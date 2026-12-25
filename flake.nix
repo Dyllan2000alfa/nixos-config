@@ -18,6 +18,8 @@
 
     robotnix.url = "github:nix-community/robotnix";
 
+    vgpu4nixos.url = "github:benkoppe/vgpu4nixos";
+
     disko = {
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
