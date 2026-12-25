@@ -36,7 +36,6 @@
     fastfetch
     mono
     protontricks
-    proton-vpn
     freetype
     prismlauncher
     #intiface-central
