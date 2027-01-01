@@ -44,6 +44,7 @@
     piper
     orca-slicer
     rpi-imager
+    spirv-tools
   ];
 
   # Flatpak packages to be installed to the user profile
